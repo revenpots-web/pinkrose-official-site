@@ -46,3 +46,10 @@ article,.doc{padding:42px 6vw}.features{margin-top:25px}.features section{paddin
 footer nav{flex-wrap:wrap;justify-content:center;gap:14px}footer nav a{font-size:12px}
 h2{font-size:21px}.cta{display:flex;margin:20px 0 0}.mail a{display:block}
 }
+#withdraw [hidden]{display:none}#withdraw button{font-family:inherit;flex-direction:row;width:auto}
+#withdraw button:disabled{opacity:.5;cursor:not-allowed}#withdraw #status:not(:empty){margin-top:21px;color:#ffdfa4}
+#review{border:1px solid var(--line);padding:clamp(14px,3vw,28px);margin-top:18px;background:#14131b}
+#account{display:block;color:#ffdda3;margin-bottom:14px;unicode-bidi:isolate}
+#review label{display:block;margin-top:18px;cursor:pointer}#ack{width:20px;height:20px;vertical-align:middle;accent-color:#c99361}
+#erase{background:#662c37;border-color:#efac9c;color:#fff4ec}
+@media(max-width:660px){#withdraw button{width:100%}}
