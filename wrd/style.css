@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#e2c498;--line:#b998644d;--ink:#14141c;--serif:Georgia,"Batang",serif}
+body{margin:0;background:var(--ink);color:#fff4e1;font:16px/1.85 "Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--gold);text-underline-offset:5px}
+a:hover,button:hover{color:white}
+header,footer,.select{display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:#101016;border-bottom:1px solid var(--line)}
+header{height:70px}
+header a,footer a{text-decoration:none;color:#dfdbd6}
+.brand{font:18px var(--serif);letter-spacing:2px;color:#fff2dd}
+.brand b{font-size:28px;vertical-align:middle;margin-right:10px}
+.brand b,em,nav a[aria-current],small{color:var(--gold);font-style:normal}
+nav{display:flex;gap:30px;font-size:14px}
+.stage{position:relative;background:#1b1920;overflow:hidden}
+.stage img{width:100%;display:block;aspect-ratio:1844/853;object-fit:cover}
+.stage:after{content:"";position:absolute;inset:0;background:linear-gradient(#0a091520,transparent 15%,transparent 76%,#101016aa)}
+.select{justify-content:center;gap:clamp(10px,3vw,54px);padding:20px 0;background:linear-gradient(90deg,#101016,#25222d,#101016);border-top:1px solid var(--line)}
+button{cursor:pointer;display:flex;align-items:center;gap:12px;color:#dfd5cd;background:none;border:0;font:16px var(--serif);padding:4px}
+button i{width:56px;height:56px;background:var(--art) 70.8% 4.1% / 1260% auto;border-radius:50%;border:1px solid #ab957c;filter:saturate(.52);display:block}
+button[data-id="0"] i{background-position:70.5% 2.4%}button[data-id="4"] i{background-position:69.4% 4%}button[data-id="5"] i{background-position:70.6% 6%}button[aria-pressed=true]{color:#ffe4b7}
+button[aria-pressed=true] i,button:hover i{outline:1px solid var(--gold);outline-offset:3px;box-shadow:0 0 20px #ffcc8066;filter:none}
+article{margin:auto;padding:76px 6vw 92px}
+.intro{text-align:center;max-width:1400px}
+small{font:13px var(--serif);letter-spacing:.26em}
+h1,h2{font-family:var(--serif);font-weight:500}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.4;margin:12px 0 24px}
+h2{font-size:23px;color:#efd6ae;margin:0 0 10px}
+p{color:#d4d1d7;margin:0}
+.features{display:grid;grid-template-columns:repeat(3,1fr);margin:46px 0 18px}
+.features section{padding:0 9%}
+.features section+section{border-left:1px solid var(--line)}
+.features h2:before{display:block;content:"✧";font-size:28px;color:var(--gold);margin-bottom:6px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:25px;margin:30px 12px 0 0;padding:12px 28px;text-decoration:none;border:1px solid #c8a978;background:linear-gradient(120deg,#3c322b,#241f21);color:#ffe9c6;box-shadow:inset 0 0 0 3px #19191e;font-size:15px}
+.cta:hover{background:#574338}
+.doc{max-width:910px;padding:64px 52px;background:linear-gradient(#201f29ee,#15151dfc);border-inline:1px solid var(--line)}
+main:has(.doc){background:linear-gradient(#11111ae0,#111119fa),url(art/0.webp) center top/cover fixed}
+.doc section,.mail{border-top:1px solid var(--line);margin-top:32px;padding-top:28px}
+.effective{color:var(--gold);font-size:15px}.doc strong{color:#f3e0c5}
+footer{border-top:1px solid var(--line);font:14px var(--serif);color:#bcb3af;padding-block:32px;gap:22px}
+@media(max-width:920px){
+.select{gap:5vw}button{flex-direction:column;font-size:14px}.features{display:block}.features section+section{border:0;margin-top:24px}footer{flex-direction:column}}
+@media(max-width:660px){
+header{padding:0 4%;height:60px}.brand{font-size:13px;letter-spacing:1px}.brand b{display:none}.brand em{display:block;text-align:center;font-size:10px;letter-spacing:4px;margin-top:3px}
+nav{gap:16px;font-size:13px}.stage img{aspect-ratio:1.78;object-position:50% center}
+.select{justify-content:space-evenly;gap:0;padding:14px 0 10px}button{font-size:13px;gap:10px;padding:4px 0;min-width:15%}button i{width:11vw;height:11vw}
+article,.doc{padding:42px 6vw}.features{margin-top:25px}.features section{padding:0}
+footer nav{flex-wrap:wrap;justify-content:center;gap:14px}footer nav a{font-size:12px}
+h2{font-size:21px}.cta{display:flex;margin:20px 0 0}.mail a{display:block}
+}

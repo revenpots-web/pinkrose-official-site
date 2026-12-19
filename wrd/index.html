@@ -1,0 +1,12 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#121219"><title>게임 소개 · White Rose Defense</title><link rel="stylesheet" href="./style.css"><body>
+<header><a class="brand" href="./"><b>✧</b> WHITE ROSE <em>DEFENSE</em></a><nav><a href="./" aria-current="page">게임 소개</a><a href="./support/" >고객지원</a></nav></header>
+<main><div class="stage"><img id="scene" src="art/0.webp" alt="성당에 선 루미나와 White Rose Defense 로고" fetchpriority="high"></div>
+<div class="select" role="group" aria-label="기사단 일러스트 선택"><button type="button" aria-pressed="true" data-id="0"><i style="--art:url(art/0.webp)"></i>루미나</button><button type="button" aria-pressed="false" data-id="1"><i style="--art:url(art/1.webp)"></i>칼리스</button><button type="button" aria-pressed="false" data-id="2"><i style="--art:url(art/2.webp)"></i>세라프</button><button type="button" aria-pressed="false" data-id="3"><i style="--art:url(art/3.webp)"></i>리아나</button><button type="button" aria-pressed="false" data-id="4"><i style="--art:url(art/4.webp)"></i>아이린</button><button type="button" aria-pressed="false" data-id="5"><i style="--art:url(art/5.webp)"></i>리벨라</button></div>
+<article class="intro"><small>WHITE ROSE DEFENSE</small><h1>화이트로즈 기사단</h1><p>최적의 조합으로 나만의 기사단을 완성하세요.</p>
+<div class="features"><section><h2>60개의 전장</h2><p>여섯 자리에 기사를 배치하고 같은 기사를 합성하세요. 한정된 리프를 소환과 강화에 어떻게 나눌지는 지휘관의 선택입니다.</p></section><section><h2>공허의 환영</h2><p>단일 캐릭터로 환영을 돌파해 가장 강한 힘을 마주하세요.</p></section><section><h2>공허의 근원</h2><p>마지막 전장 너머의 거울에 도전하세요. 기사단 전체 피해량과 기사별 피해량으로 기록을 겨룹니다.</p></section></div>
+<a class="cta" href="support/">고객지원 <span>→</span></a></article>
+<script>
+const pic=document.querySelector('#scene'),buttons=document.querySelectorAll('button[data-id]');
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b))); pic.src='art/'+b.dataset.id+'.webp';pic.alt='성당에 선 '+b.textContent+' · White Rose Defense 로고';});
+</script></main>
+<footer><nav><a href="./privacy/" >개인정보처리방침</a><a href="./terms/" >이용약관</a><a href="./delete-account/" >계정 삭제</a><a href="./support/" >고객지원</a></nav><div>© 2026 Pink Rose</div></footer></body></html>
